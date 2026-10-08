@@ -27,7 +27,7 @@ In the browser, decoding runs on a single thread.
 
 ### How fast is it?
 On a multi-core machine it decodes phone photos faster than ffmpeg, because grid tiles are decoded in parallel
-(a 12 MP iPhone photo takes about 40 ms on a 10-core Mac).
+(a 12 MP iPhone photo takes about 35 ms on a 10-core Mac).
 Single-threaded decoding is slower than ffmpeg; see [[Validation]] for numbers.
 
 ### What about patents?
