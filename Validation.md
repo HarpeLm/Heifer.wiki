@@ -31,13 +31,13 @@ Five cargo-fuzz targets run every night on GitHub Actions, each on its own machi
 - a CABAC round trip.
 
 ## Benchmarks
-Median decode time on a 10-core Apple Silicon Mac (heifer 0.1.2):
+Median decode time on a 10-core Apple Silicon Mac (heifer 0.2.0):
 
 | Image | heifer | heifer, 1 thread | ffmpeg |
 |---|---|---|---|
-| Xiaomi, 5 MP | 20 ms | 115 ms | 58 ms |
-| iPhone 13 Pro, 12 MP | 36 ms | 187 ms | 97 ms |
-| 8000×6000, 48 MP | 187 ms | 1.0 s | 581 ms |
-| Galaxy S24 Ultra, 200 MP | 0.61 s | 2.4 s | fails |
+| Xiaomi, 5 MP | 22 ms | 120 ms | 56 ms |
+| iPhone 13 Pro, 12 MP | 40 ms | 167 ms | 96 ms |
+| 8000×6000, 48 MP | 196 ms | 0.97 s | 582 ms |
+| Galaxy S24 Ultra, 200 MP | 0.54 s | 2.1 s | fails |
 
 Reproduce with `scripts/bench.py`, and the conformance results with `scripts/conformance.py` (see the README's Development section).

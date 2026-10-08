@@ -4,7 +4,7 @@
 
 ```toml
 [dependencies]
-heifer = "0.1"
+heifer = "0.2"
 ```
 
 No system library or C toolchain is needed.
@@ -49,7 +49,7 @@ if let Some(exif) = meta.exif_fields() {
 ## With the `image` crate
 
 ```toml
-heifer = { version = "0.1", features = ["image"] }
+heifer = { version = "0.2", features = ["image"] }
 ```
 
 ```rust
